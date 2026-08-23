@@ -8,7 +8,18 @@ form.addEventListener('submit', function (e) {
   if (text === '') return;
 
   const item = document.createElement('li');
-  item.textContent = text;
+
+  const label = document.createElement('span');
+  label.textContent = text;
+
+  const deleteBtn = document.createElement('button');
+  deleteBtn.textContent = 'Eliminar';
+  deleteBtn.addEventListener('click', function () {
+    item.remove();
+  });
+
+  item.appendChild(label);
+  item.appendChild(deleteBtn);
   list.appendChild(item);
 
   input.value = '';
