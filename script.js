@@ -1,6 +1,11 @@
 const form = document.getElementById('task-form');
 const input = document.getElementById('task-input');
 const list = document.getElementById('task-list');
+const themeToggle = document.getElementById('theme-toggle');
+
+themeToggle.addEventListener('click', function () {
+  document.body.classList.toggle('dark');
+});
 
 form.addEventListener('submit', function (e) {
   e.preventDefault();
